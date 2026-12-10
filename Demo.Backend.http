@@ -1,0 +1,11 @@
+@Demo.Backend_HostAddress = http://localhost:5257
+
+GET {{Demo.Backend_HostAddress}}/api/cars
+Accept: application/json
+
+###
+
+GET {{Demo.Backend_HostAddress}}/api/cars/1
+Accept: application/json
+
+###
